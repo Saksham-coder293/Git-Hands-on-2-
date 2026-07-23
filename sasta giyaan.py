@@ -1,0 +1,1 @@
+e = "suniyo teri khair nhi"
